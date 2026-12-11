@@ -1,0 +1,5050 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-07",
+  "generatedAt": "2026-12-07T17:16:15Z",
+  "sources": [
+    {
+      "name": "Opportunity Desk",
+      "url": "https://opportunitydesk.org",
+      "ok": true,
+      "items": 35
+    },
+    {
+      "name": "Opportunities For Youth",
+      "url": "https://opportunitiesforyouth.org",
+      "ok": false,
+      "items": 0
+    },
+    {
+      "name": "Opportunities For Africans",
+      "url": "https://www.opportunitiesforafricans.com",
+      "ok": false,
+      "items": 0
+    },
+    {
+      "name": "Youth Opportunities Hub",
+      "url": "https://youthopportunitieshub.com",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "name": "Opportunities Corners",
+      "url": "https://opportunitiescorners.com",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "hc-8924498e4e",
+      "title": "청소년참여위원회",
+      "org": "성평등가족부 (지자체별 운영주체)",
+      "description": "A local-government committee where teens give input on youth policy. Each region recruits members every year, usually in Feb-Mar.",
+      "url": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        10,
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "ageMin": 9,
+      "ageMax": 24,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "지자체 청소년 정책에 직접 의견을 내는 위원회 활동이에요. 매년 초 지역별로 위원을 모집해요.",
+        "en": "A local-government committee where teens give input on youth policy. Each region recruits members every year, usually in Feb-Mar."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-07aa2053fc",
+      "title": "청소년운영위원회",
+      "org": "성평등가족부 (각 청소년수련시설)",
+      "description": "Teens help shape programs and operations at their local youth facility. Each facility recruits members every Jan-Feb.",
+      "url": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        11,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "ageMin": 9,
+      "ageMax": 24,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "청소년수련시설의 프로그램과 운영에 청소년이 직접 의견을 내요. 매년 초 시설별로 위원을 모집해요.",
+        "en": "Teens help shape programs and operations at their local youth facility. Each facility recruits members every Jan-Feb."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-cb2f334707",
+      "title": "청소년특별회의",
+      "org": "성평등가족부 / 한국청소년활동진흥원",
+      "description": "A national council where teens propose youth policy. Announcements usually appear in the first months of each year.",
+      "url": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        10,
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.mogef.go.kr/sp/yth/sp_yth_f003.do",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "청소년이 전국 단위 청소년 정책을 직접 제안하는 회의예요. 매년 초 공고를 확인해요.",
+        "en": "A national council where teens propose youth policy. Announcements usually appear in the first months of each year."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-ebdd7caa9a",
+      "title": "청소년 그룹활동 지원사업 (청소년동아리·프로젝트팀)",
+      "org": "성평등가족부",
+      "description": "Teen clubs and project teams that run their own activities can get support. Dates follow the yearly announcement.",
+      "url": "https://www.mogef.go.kr/sp/yth/sp_yth_f001.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        11,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.mogef.go.kr/sp/yth/sp_yth_f001.do",
+      "ageMin": 9,
+      "ageMax": 24,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "친구들과 동아리나 프로젝트팀을 만들어 직접 활동을 꾸려요. 매년 공고에 맞춰 지원받아요.",
+        "en": "Teen clubs and project teams that run their own activities can get support. Dates follow the yearly announcement."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-16ec92654b",
+      "title": "청소년 자원봉사 (DOVOL, 1365 자원봉사포털 연계)",
+      "org": "1365 자원봉사포털 / 청소년자원봉사시스템(DOVOL)",
+      "description": "Find and apply to volunteer work open to middle and high school students. Each listing has its own dates.",
+      "url": "https://www.1365.go.kr/vols/1749551493993/partcptn/otherInsttCptn.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        3,
+        11,
+        15
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.1365.go.kr/vols/1749551493993/partcptn/otherInsttCptn.do",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "청소년이 참여할 수 있는 봉사 활동을 찾아 신청해요. 활동마다 모집 기간이 달라요.",
+        "en": "Find and apply to volunteer work open to middle and high school students. Each listing has its own dates."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-07c276316b",
+      "title": "The Earth Prize 2027",
+      "org": "The Earth Prize",
+      "description": "A global environmental sustainability competition for students aged 13 to 19. Registration closes 10 January 2027.",
+      "url": "https://www.theearthprize.org/",
+      "deadline": "2027-01-10",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        7,
+        12,
+        13,
+        15
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.theearthprize.org/competition",
+      "ageMin": 13,
+      "ageMax": 19,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "전 세계 13~19세 학생이 환경 문제 해결 아이디어를 겨루는 대회예요. 영어로 참여해요.",
+        "en": "A global environmental sustainability competition for students aged 13 to 19. Registration closes 10 January 2027."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-d5b9eab251",
+      "title": "National Geographic Slingshot Challenge 2027",
+      "org": "National Geographic Society",
+      "description": "Youth aged 13 to 18 anywhere in the world submit a video of an environmental idea, alone or in a team of up to six.",
+      "url": "https://nationalgeographic.org/explore/programs/slingshot/challenge-materials",
+      "deadline": "2027-02-05",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://nationalgeographic.org/explore/programs/slingshot/challenge-materials",
+      "ageMin": 13,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "13~18세라면 어느 나라에서든 환경 아이디어를 영상으로 제출할 수 있어요. 혼자 또는 최대 6명 팀으로 참여해요.",
+        "en": "Youth aged 13 to 18 anywhere in the world submit a video of an environmental idea, alone or in a team of up to six."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-7a35b302aa",
+      "title": "월드비전 세계시민학교 내게 온 지구 (기후환경교육)",
+      "org": "월드비전 세계시민학교",
+      "description": "A school-based climate and environment course covering water, ecosystems and sustainable consumption. A teacher applies for the class.",
+      "url": "https://wvschool.or.kr/frt/experience/exp_myearth.do",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        6,
+        12,
+        13,
+        15
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCPG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.worldvision.or.kr/participate/schoolParticipation",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "M1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "학교에서 기후위기와 물, 생태계, 지속가능한 소비를 배우는 수업이에요. 선생님이 신청하면 우리 반이 함께 활동해요.",
+        "en": "A school-based climate and environment course covering water, ecosystems and sustainable consumption. A teacher applies for the class."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-8de47c9e1e",
+      "title": "월드비전 Basic for Girls 캠페인 (여아권리보호캠페인)",
+      "org": "월드비전 세계시민학교",
+      "description": "Sew a cotton pad or make an encouragement note kit for girls in other regions. Open year-round to middle and high school students.",
+      "url": "https://wvschool.or.kr/frt/experience/exp_basicgirls.do",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        4,
+        5,
+        10
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.worldvision.or.kr/participate/schoolParticipation",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "M1",
+      "gradeMax": "H3",
+      "region": "global",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "면생리대나 응원 노트를 직접 만들어 전 세계 소녀들에게 보내는 활동이에요. 개인이나 모둠으로 참여할 수 있어요.",
+        "en": "Sew a cotton pad or make an encouragement note kit for girls in other regions. Open year-round to middle and high school students."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-051adc2c7c",
+      "title": "Blue Planet Awareness Contest 2027 (Ocean Awareness Contest)",
+      "org": "Bow Seat",
+      "description": "An international contest for ages 11 to 18: submit art, film, writing or poetry on ocean and environmental themes. The 2027 theme is environmental disinformation.",
+      "url": "https://bowseat.org/programs/ocean-awareness-contest/how-to-enter/",
+      "deadline": "2027-06-07",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        12,
+        13,
+        14,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://bowseat.org/programs/ocean-awareness-contest/how-to-enter/",
+      "ageMin": 11,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "바다와 환경을 주제로 그림, 영상, 글, 시를 내는 국제 대회예요. 영어로 진행되고 2027년 주제는 환경 허위정보예요.",
+        "en": "An international contest for ages 11 to 18: submit art, film, writing or poetry on ocean and environmental themes. The 2027 theme is environmental disinformation."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-57a7be4f91",
+      "title": "Technovation Girls 2027",
+      "org": "Technovation",
+      "description": "A free program where girls and nonbinary teens build an app that solves a community problem, in teams of 1 to 5. Registration closes 11 March 2027.",
+      "url": "https://technovationchallenge.org/get-involved/students",
+      "deadline": "2027-03-11",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        5,
+        9,
+        11
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://technovationchallenge.org/submission-guidelines/",
+      "ageMin": 8,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "여학생과 논바이너리 청소년이 1~5명 팀으로 우리 동네 문제를 푸는 앱을 만드는 무료 활동이에요. 영어로 진행되고 등록은 3월 11일까지예요.",
+        "en": "A free program where girls and nonbinary teens build an app that solves a community problem, in teams of 1 to 5. Registration closes 11 March 2027."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-5b0ec68051",
+      "title": "Learning Planet Youth Design Challenge",
+      "org": "Learning Planet Institute",
+      "description": "Young people aged 15 to 26 pitch projects on peace, mental health or climate online. Shortlisted projects get online mentoring from March to June 2027.",
+      "url": "https://www.learningplanetinstitute.org/en/programs/learning-planet-youth-design-challenge",
+      "deadline": "2027-01-07",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        13,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.learningplanetinstitute.org/en/programs/learning-planet-youth-design-challenge",
+      "ageMin": 15,
+      "ageMax": 26,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "15~26세가 평화, 정신건강, 기후 주제의 프로젝트를 온라인으로 제안하는 활동이에요. 뽑히면 온라인 멘토링을 받아요.",
+        "en": "Young people aged 15 to 26 pitch projects on peace, mental health or climate online. Shortlisted projects get online mentoring from March to June 2027."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-ac5a8731fa",
+      "title": "Jacobs Teen Innovation Challenge 2027 (JTIC27)",
+      "org": "Pactful",
+      "description": "A free worldwide challenge where teens aged 13 to 18 work in teams on an innovation for a real local problem. An adult aged 18 or over registers the team.",
+      "url": "https://www.pactful.org/jtic27/",
+      "deadline": "2027-04-17",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        8,
+        9,
+        11
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.pactful.org/jtic27/",
+      "ageMin": 13,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "13~18세가 팀을 꾸려 주변 문제를 풀 아이디어를 만드는 무료 활동이에요. 만 18세 이상 어른 한 명이 팀을 등록해야 해요.",
+        "en": "A free worldwide challenge where teens aged 13 to 18 work in teams on an innovation for a real local problem. An adult aged 18 or over registers the team."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-858bb70415",
+      "title": "TSL International Student Competition 2027: Navigating El Nino",
+      "org": "Trust for Sustainable Living",
+      "description": "A worldwide essay competition: argue how world leaders should respond to extreme weather such as El Nino. There is a 12 to 18 category; a teacher or parent submits the entry.",
+      "url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
+      "deadline": "2027-03-01",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        11,
+        13,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
+      "ageMin": 7,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "엘니뇨 같은 극한 기후에 세계 지도자가 어떻게 대응해야 할지 영어로 글을 쓰는 대회예요. 12~18세 부문이 있고 선생님이나 부모님이 등록해요.",
+        "en": "A worldwide essay competition: argue how world leaders should respond to extreme weather such as El Nino. There is a 12 to 18 category; a teacher or parent submits the entry."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-314bbf52b6",
+      "title": "한국인공지능올림피아드 (KOAI) 2027",
+      "org": "한국정보기술진흥원 (KOAI 조직위원회)",
+      "description": "A national AI written exam and coding test with middle and high school tracks. The high school track closes 8 January 2027, the middle school track 24 January. There is an entry fee.",
+      "url": "https://kitpa.org/notice/89",
+      "deadline": "2027-01-08",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://kitpa.org/storage/e5dbe414-607d-4d7d-ae10-eb19697303c8.pdf",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "M1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "인공지능 필기시험과 코딩테스트로 겨루는 전국 대회예요. 고등부는 1월 8일, 중등부는 1월 24일까지 접수하고 전형료가 있어요.",
+        "en": "A national AI written exam and coding test with middle and high school tracks. The high school track closes 8 January 2027, the middle school track 24 January. There is an entry fee."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-084a97d8d7",
+      "title": "Diamond Challenge 2027",
+      "org": "Horn Entrepreneurship, University of Delaware",
+      "description": "An international high school contest with a business track and a social innovation track. Teams of 2 to 4 plus one adult advisor, in English.",
+      "url": "https://horn.udel.edu/comms2627",
+      "deadline": "2027-01-14",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        8,
+        9,
+        10
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://horn.udel.edu/comms2627",
+      "ageMin": 14,
+      "ageMax": 18,
+      "gradeMin": "H1",
+      "gradeMax": "H3",
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "고등학생 2~4명이 팀으로 사업이나 사회 문제 해결 아이디어를 내는 국제 대회예요. 영어로 내고 어른 지도자 한 명이 필요해요.",
+        "en": "An international high school contest with a business track and a social innovation track. Teams of 2 to 4 plus one adult advisor, in English."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-e2821a89c5",
+      "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
+      "org": "라사라패션교육개발",
+      "description": "A nationwide contest where high schoolers use AI to design what people might wear in 2030. Enter alone or as a pair, online.",
+      "url": "https://www.rasara61.com/제6회-플라이하이-ai-패션-디자인-고교-콘테스트/",
+      "deadline": "2026-12-23",
+      "location": "online",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9,
+        12
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.rasara61.com/제6회-플라이하이-ai-패션-디자인-고교-콘테스트/",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "H1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "AI로 2030년의 옷차림을 디자인해 보는 고등학생 대회예요. 혼자 또는 2명이 팀으로 온라인 접수해요.",
+        "en": "A nationwide contest where high schoolers use AI to design what people might wear in 2030. Enter alone or as a pair, online."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-dbae8f4c4d",
+      "title": "제5회 진주남강청소년문학상 현상 공모",
+      "org": "진주남강문학회",
+      "description": "A nationwide youth literature prize for school students and out-of-school youth. Entries go by post, postmarked by 30 January 2027.",
+      "url": "https://cafe.naver.com/jinjunamgangmundan/86",
+      "deadline": "2027-01-30",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112300",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "E1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "전국 초중고 학생과 학교 밖 청소년이 글을 써서 내는 문학상이에요. 우편으로 1월 30일 소인까지 접수해요.",
+        "en": "A nationwide youth literature prize for school students and out-of-school youth. Entries go by post, postmarked by 30 January 2027."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-d22b322136",
+      "title": "Learning to Be Heard Challenge (Immerse Education)",
+      "org": "Immerse Education",
+      "description": "A free speaking challenge for ages 14 to 18: answer one question in a video of up to one minute.",
+      "url": "https://www.immerse.education/essay-competition/",
+      "deadline": "2027-01-10",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.immerse.education/essay-competition/",
+      "ageMin": 14,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "질문 하나에 1분 이내 영상으로 답하는 무료 말하기 활동이에요. 만 14~18세가 참여하고 영어로 진행해요.",
+        "en": "A free speaking challenge for ages 14 to 18: answer one question in a video of up to one minute."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-a026360e9f",
+      "title": "The Concord Review (history paper submission)",
+      "org": "The Concord Review",
+      "description": "A journal that publishes history research papers written by secondary school students. Papers must be in English; the next deadline is 1 February 2027.",
+      "url": "https://www.tcr.org/submit",
+      "deadline": "2027-02-01",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.tcr.org/submit",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": false,
+      "blurb": {
+        "ko": "고등학생이 쓴 역사 연구 논문을 싣는 학술지예요. 영어 논문을 내야 하고 다음 마감은 2월 1일이에요.",
+        "en": "A journal that publishes history research papers written by secondary school students. Papers must be in English; the next deadline is 1 February 2027."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-f300ea7c64",
+      "title": "Wharton Global High School Investment Competition",
+      "org": "Wharton Global Youth Program, University of Pennsylvania",
+      "description": "Teams of 4 to 6 high schoolers run a virtual investment portfolio with a teacher advisor. It runs every year.",
+      "url": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        8
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://globalyouth.wharton.upenn.edu/competitions/investment-competition/",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": true,
+      "blurb": {
+        "ko": "4~6명 팀이 선생님 지도로 가상 투자 포트폴리오를 운영하는 대회예요. 영어로 진행하고 매년 열려요.",
+        "en": "Teams of 4 to 6 high schoolers run a virtual investment portfolio with a teacher advisor. It runs every year."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-93af9580aa",
+      "title": "John Locke Institute Global Essay Prize",
+      "org": "John Locke Institute",
+      "description": "A free English essay prize on economics, politics, philosophy, law and more, for anyone under 19. It runs every year.",
+      "url": "https://www.johnlockeinstitute.com/essay-competition",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.johnlockeinstitute.com/essay-competition",
+      "ageMin": null,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": true,
+      "blurb": {
+        "ko": "경제, 정치, 철학, 법 같은 주제로 영어 에세이를 쓰는 무료 대회예요. 만 19세 미만이면 참여할 수 있고 매년 열려요.",
+        "en": "A free English essay prize on economics, politics, philosophy, law and more, for anyone under 19. It runs every year."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-58099eda3a",
+      "title": "Breakthrough Junior Challenge",
+      "org": "Breakthrough Prize Foundation",
+      "description": "Explain a physics, life science or maths idea in a short video. Individuals aged 13 to 18 enter; it runs every year.",
+      "url": "https://breakthroughjuniorchallenge.org/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://breakthroughjuniorchallenge.org/faq",
+      "ageMin": 13,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": true,
+      "blurb": {
+        "ko": "물리, 생명과학, 수학 개념을 짧은 영상으로 설명하는 대회예요. 만 13~18세가 혼자 참가하고 매년 열려요.",
+        "en": "Explain a physics, life science or maths idea in a short video. Individuals aged 13 to 18 enter; it runs every year."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-f34cf7e91c",
+      "title": "Immerse Education Essay Competition",
+      "org": "Immerse Education",
+      "description": "A free 500-word English essay contest for students aged 13 to 18 worldwide. A new round has not been announced yet.",
+      "url": "https://www.immerse.education/essay-competition/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCDG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.immerse.education/essay-competition/",
+      "ageMin": 13,
+      "ageMax": 18,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": true,
+      "blurb": {
+        "ko": "500단어 영어 에세이를 내는 무료 대회예요. 만 13~18세면 어디서든 참여할 수 있어요.",
+        "en": "A free 500-word English essay contest for students aged 13 to 18 worldwide. A new round has not been announced yet."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-cb2bfaba64",
+      "title": "Young Reporters for the Environment (YRE)",
+      "org": "Foundation for Environmental Education (FEE)",
+      "description": "Report on environmental issues around you through articles, photos or video. There is a 15 to 18 category; a Korean operator is not confirmed.",
+      "url": "https://www.yre.global/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        12,
+        13
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCDL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.yre.global/join-us",
+      "ageMin": 11,
+      "ageMax": 25,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "global",
+      "language": "en",
+      "recurring": true,
+      "blurb": {
+        "ko": "내 주변 환경 문제를 기사, 사진, 영상으로 보도하는 국제 활동이에요. 15~18세 부문이 있고, 한국 운영 기관은 아직 확인하지 못했어요.",
+        "en": "Report on environmental issues around you through articles, photos or video. There is a 15 to 18 category; a Korean operator is not confirmed."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-7960532880",
+      "title": "청소년적십자(RCY)",
+      "org": "대한적십자사",
+      "description": "A Korean Red Cross youth group where middle and high school students volunteer and do humanitarian work through a school or local unit. There is a membership fee.",
+      "url": "https://www.redcross.or.kr/main/cm/conts/contsView.do?mi=2238&contsId=1402",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        1,
+        3,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.redcross.or.kr/main/cm/conts/contsView.do?mi=2596&contsId=1060",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "M1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": true,
+      "blurb": {
+        "ko": "중·고등학생이 학교나 지역 단에 들어가 봉사와 인도주의 활동을 하는 청소년 단체예요. 가입비가 있어요.",
+        "en": "A Korean Red Cross youth group where middle and high school students volunteer and do humanitarian work through a school or local unit. There is a membership fee."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-b535c10547",
+      "title": "UN 청소년 미래 정상 회의 Winter Session (MUNY9)",
+      "org": "서울YMCA",
+      "description": "A three-day Model UN built on the SDGs, held 4 to 6 January 2027 in Goyang. Students debate institutional reforms such as the Security Council. There is a fee (380,000 KRW with lodging).",
+      "url": "https://munykorea.org",
+      "deadline": "2026-12-18",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        10,
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://munykorea.org",
+      "ageMin": 14,
+      "ageMax": 24,
+      "gradeMin": "M1",
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "SDGs를 바탕으로 유엔 회의를 직접 모의해 보는 2박 3일 활동이에요. 안보리 개혁 같은 제도 의제를 토론하고, 참가비가 있어요.",
+        "en": "A three-day Model UN built on the SDGs, held 4 to 6 January 2027 in Goyang. Students debate institutional reforms such as the Security Council. There is a fee (380,000 KRW with lodging)."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-86196d669a",
+      "title": "평창 대화면 도시재생사업 청소년 교육캠프 - 그린바이오 청소년 아카데미",
+      "org": "평창군 / 서울대학교 그린바이오과학기술연구원",
+      "description": "A free two-day camp in Pyeongchang (21 to 22 January 2027) with green-bio career talks and science experiments. Open to students from 중3 to high school nationwide.",
+      "url": "https://daehwa-camp.vercel.app/",
+      "deadline": "2027-01-04",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        2,
+        4,
+        8
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://daehwa-camp.vercel.app/",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "M3",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "평창에서 1박 2일 동안 그린바이오 진로 특강과 과학 실험을 체험하는 무료 캠프예요. 중3부터 고등학생까지 전국에서 신청할 수 있어요.",
+        "en": "A free two-day camp in Pyeongchang (21 to 22 January 2027) with green-bio career talks and science experiments. Open to students from 중3 to high school nationwide."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-9329252162",
+      "title": "2027년 제12대 금천구 청소년의회 의원 모집",
+      "org": "금천구 / 시립금천청소년센터",
+      "description": "A local youth council that researches neighbourhood problems and drafts ordinance proposals for a public hearing. For teens who live or study in Geumcheon-gu, Seoul.",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=30&gbn=view&gp=1&ix=112751",
+      "deadline": "2026-12-17",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        11,
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.wevity.com/?c=find&s=1&gub=2&cidx=30&gbn=view&gp=1&ix=112751",
+      "ageMin": 14,
+      "ageMax": 19,
+      "gradeMin": "M1",
+      "gradeMax": "H3",
+      "region": "KR-11",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "동네 문제를 조사하고 조례 제안서를 만들어 공청회에서 발표하는 청소년의회예요. 금천구에 살거나 금천구 학교에 다니면 신청할 수 있어요.",
+        "en": "A local youth council that researches neighbourhood problems and drafts ordinance proposals for a public hearing. For teens who live or study in Geumcheon-gu, Seoul."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-5853f9d91e",
+      "title": "[월곡청소년센터] 개관 5주년 기념행사 자원봉사자 모집",
+      "org": "월곡청소년센터",
+      "description": "A one-day volunteer role at a Seoul youth centre event on 19 December 2026: set up booths and guide visitors. Counts for 6 volunteer hours.",
+      "url": "https://wgyouth.or.kr/bbs/board.php?bo_table=notice&wr_id=503",
+      "deadline": "2026-12-18",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        11,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://wgyouth.or.kr/bbs/board.php?bo_table=notice&wr_id=503",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "H1",
+      "gradeMax": null,
+      "region": "KR-11",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "청소년센터 기념행사에서 부스를 꾸리고 참가자를 안내하는 하루 봉사 활동이에요. 봉사 6시간을 인정받아요.",
+        "en": "A one-day volunteer role at a Seoul youth centre event on 19 December 2026: set up booths and guide visitors. Counts for 6 volunteer hours."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-1189ad4cbc",
+      "title": "제6회 WONDERCHILD 창의발명대회",
+      "org": "매일경제MBN & GIA 마이크로랩",
+      "description": "An invention contest in fields such as AI, robotics, mobility and biotech. The first round is online; the final on 30 January 2027 is in person. There is an entry fee.",
+      "url": "https://wonderchild.co.kr/",
+      "deadline": "2027-01-14",
+      "location": "offline",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://wonderchild.co.kr/",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": "E1",
+      "gradeMax": "H3",
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "AI, 로봇, 모빌리티, 바이오 같은 분야에서 발명품을 만들어 내는 대회예요. 예선은 온라인, 본선은 직접 발표하고 참가비가 있어요.",
+        "en": "An invention contest in fields such as AI, robotics, mobility and biotech. The first round is online; the final on 30 January 2027 is in person. There is an entry fee."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "hc-00649394ec",
+      "title": "2026 통일미래준비사업 통일공감 창작노래 공모전",
+      "org": "한국융합예술심리학회",
+      "description": "Write and submit an original song about Korean unification. There is a separate youth category.",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112564",
+      "deadline": "2026-12-15",
+      "location": "online",
+      "country": "South Korea",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDL"
+      ],
+      "source": "SDGTi hand-checked",
+      "addedAt": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "open",
+      "curated": true,
+      "image": null,
+      "verifiedAt": "2026-12-11",
+      "verifiedUrl": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112564",
+      "ageMin": null,
+      "ageMax": null,
+      "gradeMin": null,
+      "gradeMax": null,
+      "region": "KR",
+      "language": "ko",
+      "recurring": false,
+      "blurb": {
+        "ko": "통일을 주제로 직접 노래를 만들어 내는 공모전이에요. 청소년 부문이 따로 있어요.",
+        "en": "Write and submit an original song about Korean unification. There is a separate youth category."
+      },
+      "needsNativeReview": true
+    },
+    {
+      "id": "op-0ed1cb20bf",
+      "title": "Digispace Africa Research Fellowship 2027",
+      "org": "Opportunity Desk",
+      "description": "Are you curious about how technology is shaping Africa’s future? Do you have ideas about digital rights, emerging technologies or the policies affecting our connected societies? Apply for the Digispace Africa Research Fellowship 2027. The Digispace Africa Research Fellowship brings together emerging African researchers, professionals and changemakers to explore digital challenges",
+      "url": "https://opportunitydesk.org/2026/11/16/digispace-africa-research-fellowship-2027/",
+      "deadline": "2026-12-07",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-64cf628c84",
+      "title": "ENGYRO Research Proposal Competition 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the ENGYRO Research Proposal Competition 2027. ENGYRO is an international research proposal competition empowering high school students to explore engineering and technology through interdisciplinary research. They welcome proposals addressing engineering-related questions across a wide range of fields, including business, economics, sustainability, healthcare, aerospace, technology, and…",
+      "url": "https://opportunitydesk.org/2026/11/25/engyro-research-proposal-competition-2027/",
+      "deadline": "2026-12-07",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        4,
+        9,
+        13
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-29248d1b8a",
+      "title": "Journalism & Women Symposium (JAWS) Health Journalism Fellowship 2027 ($4,000 stipend)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Journalism & Women Symposium (JAWS) Health Journalism Fellowship 2027. The Journalism & Women Symposium (JAWS) is proud to offer a fellowship designed to empower early-career journalists and those new to the health beat who are eager to strengthen their health reporting skills. Open to women and",
+      "url": "https://opportunitydesk.org/2026/11/18/jaws-health-journalism-fellowship-2027/",
+      "deadline": "2026-12-07",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        5
+      ],
+      "benefits": [
+        "stipend"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-55eff5dc48",
+      "title": "World Food Programme (WFP) Partnerships Internship 2026 in London, UK: 8-Month Paid Internship with a Monthly Stipend of Up to US$1,000",
+      "org": "Opportunities For Youth",
+      "description": "The United Nations World Food Programme (WFP) is inviting applications for its Partnerships Internship within the WFP London Office, offering students and recent graduates an opportunity to gain practical experience in international development, humanitarian assistance, public partnerships, international relations and development policy. Based in London, United Kingdom, this eight-month, in-person internship will…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/world-food-programme-wfp-partnerships-internship-2026-in-london-uk-8-month-paid-internship-with-a-monthly-stipend-of-up-to-us1000/",
+      "deadline": "2026-12-07",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        13,
+        16,
+        17
+      ],
+      "benefits": [
+        "stipend",
+        "certificate",
+        "travel support",
+        "mentorship",
+        "networking",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-be737b46a4",
+      "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the Arctic",
+      "org": "Opportunities For Youth",
+      "description": "Young people passionate about climate action, environmental sustainability, Indigenous rights, international cooperation, and youth participation in policymaking have an exciting opportunity to engage with global discussions through the Arctic Youth Dialogue 2027 . The initiative, supported by the European Union and implemented through the Youth Together for Arctic Futures project, is inviting applications from…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
+      "deadline": "2026-12-08",
+      "location": "offline",
+      "country": "Canada",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9,
+        10,
+        13,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "travel support",
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-874416305e",
+      "title": "CrossCulture Programme (CCP) Fellowships 2027: Fully Funded International Fellowship for Civil Society Professionals and Volunteers",
+      "org": "Opportunities For Youth",
+      "description": "The CrossCulture Programme (CCP) Fellowships 2027 , organised by the Institut für Auslandsbeziehungen (ifa), offers professionals and volunteers working in civil society an opportunity to strengthen their expertise, develop international networks, and gain practical experience through a professional placement with a host organisation in Germany or one of the programme’s partner countries. The programme supports…",
+      "url": "https://opportunitiesforyouth.org/2026/10/21/crossculture-programfully-funded-to-germany/",
+      "deadline": "2026-12-08",
+      "location": "offline",
+      "country": "Germany",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        13,
+        16,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "scholarship",
+        "travel support",
+        "mentorship",
+        "networking",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ACPG",
+        "ACPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-c574c90175",
+      "title": "EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Transport and Road Infrastructure",
+      "org": "Opportunities For Youth",
+      "description": "Are you a final-year university student or recent graduate looking to gain valuable professional experience at one of the European Union’s leading financial institutions? The European Investment Bank (EIB) is inviting applications for an exciting Trainee position within its Projects Directorate, Mobility Department, Road Infrastructure Division , based at the Bank’s headquarters in Luxembourg. This traineeship…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/",
+      "deadline": "2026-12-08",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9,
+        10,
+        13,
+        17
+      ],
+      "benefits": [
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-9780f04c51",
+      "title": "Global Youth Leadership Opportunity 2027: Parliament of the World’s Religions Opens Applications for Youth Ambassador Program",
+      "org": "Opportunities For Youth",
+      "description": "The Parliament of the World’s Religions has officially opened applications for its 2027 Youth Ambassador Program , an international leadership opportunity designed to amplify young people’s voices, strengthen interfaith dialogue, and encourage meaningful youth participation in global discussions on peace, religious understanding, inclusion, and social change. Announced on November 20, 2026, the programme invites…",
+      "url": "https://opportunitiesforyouth.org/2026/11/30/global-youth-leadership-opportunity-2027-parliament-of-the-worlds-religions-opens-applications-for-youth-ambassador-program/",
+      "deadline": "2026-12-08",
+      "location": "offline",
+      "country": "Ghana",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        10,
+        16,
+        17
+      ],
+      "benefits": [
+        "stipend",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-08359b6a70",
+      "title": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for Young Professionals Aged 18–30 to Join HRP Advisory Bodies",
+      "org": "Opportunities For Youth",
+      "description": "The World Health Organization (WHO), through the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), has announced a new opportunity for early-career professionals interested in sexual and reproductive health and rights (SRHR). The initiative will introduce two designated seats for young professionals aged between 18 and 30 on HRP advisory…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
+      "deadline": "2026-12-08",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        5,
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-b2a262bf66",
+      "title": "United Nations ECA Senior Fellowship Programme 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are invited for the United Nations ECA Senior Fellowship Programme 2027. ECA is the regional arm of the United Nations in Africa. Its mandate is to promote the economic and social development of Africa. ECA’s dual role as a regional arm of the UN, and a part of the regional",
+      "url": "https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/",
+      "deadline": "2026-12-09",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-383c7b9d74",
+      "title": "YSEALI Professional Exchange Program 2027: Six-Week Fully Sponsored Leadership Exchange in the United States for Southeast Asian Professionals",
+      "org": "Opportunities For Youth",
+      "description": "The Young Southeast Asian Leaders Initiative Professional Exchange (YSEALI PE) is inviting eligible young professionals from Southeast Asia to apply for an international exchange programme designed to strengthen leadership, professional development, and collaboration between Southeast Asian and American organisations. Supported by the U.S. Department of State and funded by the U.S. Government, the YSEALI…",
+      "url": "https://opportunitiesforyouth.org/2026/10/22/young-southeast-asian-leaders-initiative-professional-fellows-program-2023-call-for-applications-fully-fundedusa/",
+      "deadline": "2026-12-10",
+      "location": "offline",
+      "country": "United States",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        9,
+        16,
+        17
+      ],
+      "benefits": [
+        "stipend",
+        "travel support",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-e27231d491",
+      "title": "SAPS Internship 2026/2027 at National Head Office: 93 Graduate Posts Open, Apply by 11 December 2026",
+      "org": "Youth Opportunities Hub",
+      "description": "SAPS Internship 2026/2027 at National Head Office: 93 Graduate Posts Open, Apply by 11 December 2026 Graduates across South Africa have a major chance to gain paid government work experience. The South African Police Service (SAPS) has opened the SAPS Internship 2026/2027 under its Graduate Recruitment programme, with 93 contract internship posts spread across six national divisions. The posts cover cybercrime…",
+      "url": "https://youthopportunitieshub.com/saps-internship-2026-2027-at-national-head-office-93-graduate-posts-open-apply-by-11-december-2026/",
+      "deadline": "2026-12-11",
+      "location": "offline",
+      "country": "South Africa",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        8,
+        9
+      ],
+      "benefits": [
+        "stipend",
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-76d2346302",
+      "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
+      "org": "Opportunities For Youth",
+      "description": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships The World Trade Organization (WTO) has announced exciting internship opportunities for postgraduate students seeking to gain international professional experience, strengthen their research and analytical skills, and develop a deeper understanding of…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+      "deadline": "2026-12-13",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        8,
+        9,
+        16
+      ],
+      "benefits": [
+        "stipend"
+      ],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-780ccbce1a",
+      "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a...",
+      "url": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
+      "deadline": "2026-12-14",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        8,
+        11
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPL",
+        "ACPL",
+        "RSPL",
+        "RCPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-04506f3e98",
+      "title": "ECOSOC Youth Forum 2027 Virtual Briefing: How Youth Networks and Stakeholders Can Get Involved and Contribute",
+      "org": "Opportunities For Youth",
+      "description": "Youth networks, youth-focused organizations, young people, and other stakeholders are invited to register for a virtual briefing about the United Nations Economic and Social Council (ECOSOC) Youth Forum 2027 . The session will raise awareness of the upcoming Forum, explain how different groups can participate, and share information about consultations and opportunities to provide substantive input. The briefing is…",
+      "url": "https://opportunitiesforyouth.org/2026/11/26/ecosoc-youth-forum-2027-virtual-briefing-how-youth-networks-and-stakeholders-can-get-involved-and-contribute/",
+      "deadline": "2026-12-15",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        16,
+        17
+      ],
+      "benefits": [
+        "certificate",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-9927de8784",
+      "title": "International Food Policy Research Institute (IFPRI) Research Fellow 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the International Food Policy Research Institute (IFPRI) Research Fellow 2027. The International Food Policy Research Institute (IFPRI) seeks a qualified candidate to serve as Associate Research Fellow or Research Fellow I in its Poverty, Gender, and Inclusion Unit. The position is based in Washington, DC or Dhaka,",
+      "url": "https://opportunitydesk.org/2026/12/04/ifpri-research-fellow-2027/",
+      "deadline": "2026-12-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        5,
+        10
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1935f1166c",
+      "title": "QNX Global Hackathon 2026 ($50,000 in prizes)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the QNX Global Hackathon 2026. For decades, QNX has been running the systems people bet their lives on, from medical devices and factory floors to trains, robots, and more than 275 million vehicles. It guarantees not just that your code runs, but exactly when. Now QNX 8.0",
+      "url": "https://opportunitydesk.org/2026/11/09/qnx-global-hackathon-2026/",
+      "deadline": "2026-12-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        9
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-6e6f356faa",
+      "title": "The Health and Welfare Sector Education and Training Authority (HWSETA) 24-Month Internship Programme (Bedfordview, Gauteng)",
+      "org": "Youth Opportunities Hub",
+      "description": "Application Deadline: 15 December 2026 Location: Bedfordview, Gauteng Duration: 24-Month Internship Programme Stipend: R13 168.06 per month The Health and Welfare Sector Education and Training Authority (HWSETA) invites applications from suitably qualified and unemployed South African graduates for three (3) ETQA Internship opportunities based at its Head Office in Bedfordview within the following ETQA units…",
+      "url": "https://youthopportunitieshub.com/the-health-and-welfare-sector-education-and-training-authority-hwseta-24-month-internship-programme/",
+      "deadline": "2026-12-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        13
+      ],
+      "benefits": [
+        "stipend",
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-71b7ed44b6",
+      "title": "World Agriculture Forum (WAF) Global Internship Program 2027",
+      "org": "Opportunity Desk",
+      "description": "Are you passionate about global agriculture, research, policy, trade, technology, innovation, and agribusinesses? The World Agriculture Forum is inviting applications for its global internship program. The internship program is for a period of three months, starting from January 15, 2027. This is your chance to contribute to global research and gain",
+      "url": "https://opportunitydesk.org/2026/11/19/waf-global-internship-program-2027/",
+      "deadline": "2026-12-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        2,
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-c20c49eaaf",
+      "title": "WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply",
+      "org": "Opportunities For Youth",
+      "description": "Application Deadline: 17 December 2026 The WIPO Young Experts Program (YEP) supports the development of early-career professionals who are passionate about Intellectual Property (IP) and its role in driving innovation and sustainable development worldwide. Through this 2-year competitive program, a select group of young and talented professionals will work first-hand on WIPO’s various initiatives. The Program offers…",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
+      "deadline": "2026-12-17",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        9,
+        13
+      ],
+      "benefits": [
+        "stipend",
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-f6f3b404cb",
+      "title": "Global Citizen Prize: 2027 Cisco Youth Leadership Award ($250,000 prize)",
+      "org": "Opportunity Desk",
+      "description": "Applications are invited for the Global Citizen Prize: 2027 Cisco Youth Leadership Award. Established by Cisco and Global Citizen, the Global Citizen Prize: 2027 Cisco Youth Leadership Award will honor three individuals aged 18–35 who have made a meaningful contribution to ending extreme poverty through the use of technology. Cisco and",
+      "url": "https://opportunitydesk.org/2026/11/19/global-citizen-prize-2027-cisco-youth-leadership-award/",
+      "deadline": "2026-12-18",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        9
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-af549d297a",
+      "title": "Postbank IT Internship 2026: 6 Posts Open in Gauteng and Bloemfontein, Apply by 18 December",
+      "org": "Youth Opportunities Hub",
+      "description": "Application Deadline: 18 December 2026 South African Postbank SOC Limited is recruiting six IT interns for 2026 . The fixed-term contract posts sit in the Information Technology business unit, with placements at Head Office in Gauteng and in Bloemfontein. The advert closes on 18 December 2026, so unemployed IT graduates have little time to apply. About the programme The internship is designed to give IT graduates…",
+      "url": "https://youthopportunitieshub.com/postbank-it-internship-2026-6-posts-open-in-gauteng-and-bloemfontein-apply-by-18-december/",
+      "deadline": "2026-12-18",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        9,
+        13,
+        16
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-dac3e57113",
+      "title": "Palabora Copper Internship Programme 2027: 56 Graduate Positions Available in South Africa",
+      "org": "Youth Opportunities Hub",
+      "description": "Palabora Copper Internship Programme 2027: 24-Month Internship Opportunities for Graduates in South Africa Are you a South African graduate looking for internship opportunities in 2027? Palabora Copper (Pty) Ltd , also known as PMC, is inviting suitably qualified graduates to apply for its 2027 Internship Programme . The opportunity is aimed at unemployed graduates who have completed their qualifications and are…",
+      "url": "https://youthopportunitieshub.com/palabora-copper-internship-programme-2027-56-graduate-positions-available-in-south-africa/",
+      "deadline": "2026-12-24",
+      "location": "offline",
+      "country": "South Africa",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        8,
+        9,
+        15
+      ],
+      "benefits": [
+        "scholarship",
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-64ab7bc0e0",
+      "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027",
+      "org": "Opportunities For Youth",
+      "description": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa University, Ethiopia, from 15–19 March 2027 . At a glance Workshop: Bridging Research and Policy: African Policy Dialogue and Training Workshop on Evidence-Informed Policymaking in Migration and…",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+      "deadline": "2026-12-30",
+      "location": "offline",
+      "country": "Ethiopia",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        10,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "travel support",
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-ddd05dd1d6",
+      "title": "African Union Internship Programme 2026: Applications Open to Graduates and Final-Year University Students Across Africa",
+      "org": "Youth Opportunities Hub",
+      "description": "Application Deadline: 31 December 2026 The African Union Commission (AUC) is inviting applications for its Internship Programme, offering young Africans an opportunity to gain practical professional experience within one of the continent’s most important regional institutions. The programme is open to eligible citizens of African Union member states, including South Africa, Zimbabwe, Zambia, Botswana, Ghana, Kenya…",
+      "url": "https://youthopportunitieshub.com/african-union-internship-programme-2026-applications-open-to-graduates-and-final-year-university-students-across-africa/",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": "South Africa",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        9,
+        13
+      ],
+      "benefits": [
+        "stipend",
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-4a3b05f444",
+      "title": "Camp Rising Sun 2027: Fully Funded International Leadership Summer Program in New York",
+      "org": "Opportunities For Youth",
+      "description": "About Camp Rising Sun 2027 Camp Rising Sun (CRS) 2027, organized by the Louis August Jonas Foundation (LAJF), is an international summer leadership program designed to develop ethical, compassionate, thoughtful and engaged young leaders. The program brings together young people from different countries, cultures and backgrounds to learn, collaborate, build relationships and develop leadership skills through an…",
+      "url": "https://opportunitiesforyouth.org/2026/11/19/camp-rising-sun-by-the-louis-august-jonas-foundation-fully-funded-summer-leadership-program-in-new-york/",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": "United States",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        5,
+        11
+      ],
+      "benefits": [
+        "fully funded",
+        "scholarship",
+        "travel support"
+      ],
+      "sdgtiTypes": [
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "2fa0067a-4aed-4b99-b10b-d2d27bebe1d1",
+      "title": "Code for America Brigade",
+      "org": "Code for America",
+      "description": "Use your tech skills to improve local government and civic services in your community.",
+      "url": "https://brigade.codeforamerica.org",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": "United States",
+      "city": "San Francisco",
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9,
+        11,
+        16
+      ],
+      "benefits": [
+        "Experience",
+        "Portfolio",
+        "Network"
+      ],
+      "sdgtiTypes": [
+        "ASPL",
+        "ACPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "6dd310ef-9096-4c71-800c-f7ac8a78608b",
+      "title": "Global Youth Biodiversity Network",
+      "org": "GYBN",
+      "description": "Connect with young conservationists worldwide. Participate in advocacy, research, and field projects.",
+      "url": "https://www.gybn.net",
+      "deadline": "2026-12-31",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        14,
+        15
+      ],
+      "benefits": [
+        "Training",
+        "Conference Access",
+        "Community"
+      ],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-22c3eb5798",
+      "title": "Morris B. Abram Fellowship 2027-2028",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Morris B. Abram Fellowship 2027-2028. The fellowship is designed to train recent college graduates. Previous UN Watch Fellows have gone on to distinguished careers in law, government, diplomacy, human rights, and journalism. UN Watch is a non-governmental organization that monitors the performance of the United Nations according",
+      "url": "https://opportunitydesk.org/2026/11/19/morris-b-abram-fellowship-2027-2028/",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-694622d24d",
+      "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027. In keeping with its commitment to fostering education and human capital development, NLNG invites applications from eligible first-year undergraduates in the 2026/2027 academic session for the 2026 NLNG Undergraduate Scholarship Scheme (UGSS). The UGSS aims to support exceptional students at",
+      "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [
+        "scholarship"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-220d447a12",
+      "title": "The develoPPP Ventures Ideas Competition 2027 for young Entrepreneurs (non-dilutive capital of 100,000 euros)",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: December 31st, 2026 Applications are now open for the 2027 develoPPP Ventures Ideas Competition. develoPPP Ventures is aimed at young companies, whose innovative business model improves living conditions...",
+      "url": "https://www.opportunitiesforafricans.com/the-developpp-ventures-ideas-competition-2027/",
+      "deadline": "2026-12-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        8
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "0982be93-b31e-4bb6-a415-44ae1de4e3b7",
+      "title": "UNICEF Voices of Youth Forum",
+      "org": "UNICEF",
+      "description": "Join the global discussion on children's rights. Share your perspective and influence policy.",
+      "url": "https://www.voicesofyouth.org",
+      "deadline": "2026-12-31",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        3,
+        4,
+        16
+      ],
+      "benefits": [
+        "Certificate",
+        "Publication",
+        "UN Recognition"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "RSDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1509099836639-18ba1795216d?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-4b0556a48b",
+      "title": "National Endowment for Democracy (NED) Fellowships 2027–2028: Reagan-Fascell Democracy Fellowship and Hurford Youth Fellowship in the USA",
+      "org": "Opportunities For Youth",
+      "description": "The National Endowment for Democracy (NED) is inviting applications from democracy advocates, civic leaders, human rights defenders, journalists, researchers, scholars, and emerging youth leaders from around the world for its prestigious 2027–2028 International Fellowship Programs in Washington, D.C., United States. These international fellowship opportunities are designed to strengthen democratic development…",
+      "url": "https://opportunitiesforyouth.org/2026/11/02/national-endowment-for-democracy-ned-fellowships-2027-2028-reagan-fascell-democracy-fellowship-and-hurford-youth-fellowship-in-the-usa/",
+      "deadline": "2027-01-05",
+      "location": "offline",
+      "country": "United States",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        9,
+        16
+      ],
+      "benefits": [
+        "stipend",
+        "travel support",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-f77d5870bd",
+      "title": "OpenAI Foundation Fellowship 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve communities around the world. You’ll join a nonprofit’s technical team as their full-time employee, applying your software engineering and applied AI skills",
+      "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+      "deadline": "2027-01-06",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9
+      ],
+      "benefits": [
+        "stipend"
+      ],
+      "sdgtiTypes": [
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-9c43ff3fbf",
+      "title": "CDC Evaluation Fellowship Program Class of 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the CDC Evaluation Fellowship Program Class of 2027. The CDC Evaluation Fellowship Program (EFP) is a two-year fellowship that enhances the quality and impact of public health programs and services. Fellows apply and strengthen evaluation skills while working in their host site to build, expand, or improve",
+      "url": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
+      "deadline": "2027-01-07",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        3
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-bf8e5b3ecd",
+      "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
+      "org": "Opportunities For Youth",
+      "description": "Introduction Are you a postgraduate researcher with a strong quantitative research background and a passion for public policy, organisational learning, public administration, social policy, and evidence-based service improvement? The University of Oxford is inviting applications for a funded DPhil studentship in Public Policy focusing on the role of external inspection in shaping organisational learning and…",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+      "deadline": "2027-01-08",
+      "location": "offline",
+      "country": "United Kingdom",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        13,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-257c347b7e",
+      "title": "IIASA Young Scientists Summer Program 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the IIASA Young Scientists Summer Program 2027. Advance your doctoral research and explore its relevance to global sustainability challenges. Join an international cohort of around 50 PhD researchers for three months of mentored research, interdisciplinary exchange, and professional development at IIASA. Over three months, you will work",
+      "url": "https://opportunitydesk.org/2026/11/30/iiasa-young-scientists-summer-program-2027/",
+      "deadline": "2027-01-10",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        13
+      ],
+      "benefits": [
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-4d82d82809",
+      "title": "iDICE Digital and Creative Skills Bootcamp 2027 for young Nigerians",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: January 10, 2027 Applications are now open for the 2027 iDICE Digital and Creative Skills Bootcamp. The iDICE Digital and Creative Skills Bootcamp is a virtual training programme...",
+      "url": "https://www.opportunitiesforafricans.com/idice-digital-and-creative-skills-bootcamp-2027-for-young-nigerians/",
+      "deadline": "2027-01-10",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-8a21ed55a5",
+      "title": "U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the U.S. Department of State Global Undergraduate Exchange Program (Global UGRAD) 2027-2028. Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, the Global Undergraduate Exchange Program (Global UGRAD) brings exceptional undergraduate student leaders from over 50 countries to U.S. colleges and universities for",
+      "url": "https://opportunitydesk.org/2026/12/04/global-undergraduate-exchange-program-2027-2028/",
+      "deadline": "2027-01-11",
+      "location": "offline",
+      "country": "United States",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-b0885adc14",
+      "title": "VBC Summer School 2027 in Vienna, Austria: Fully Funded 9-Week and 3-Month Research Programs for Bachelor’s and Master’s Students",
+      "org": "Opportunities For Youth",
+      "description": "The Vienna BioCenter (VBC) Summer School 2027 is now accepting applications from Bachelor’s and Master’s students interested in gaining hands-on research experience in a leading European life-sciences research environment. The program offers an opportunity for students to spend their summer working in internationally recognized research institutes in Vienna, Austria. Organized through Vienna BioCenter Scientific…",
+      "url": "https://opportunitiesforyouth.org/2026/11/20/vbc-summer-school-2027-in-vienna-austria-fully-funded-9-week-and-3-month-research-programs-for-bachelors-and-masters-students/",
+      "deadline": "2027-01-11",
+      "location": "offline",
+      "country": "Austria",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        13,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-cda38dfe07",
+      "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
+      "org": "Opportunities For Youth",
+      "description": "The Bezos Scholars Program 2027 is now accepting applications from ambitious young leaders who are passionate about making a positive difference in their communities. The prestigious leadership development initiative offers students an opportunity to strengthen their leadership abilities, discover their purpose, connect with a community of like-minded changemakers, and develop meaningful solutions to challenges…",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
+      "deadline": "2027-01-12",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        10,
+        13,
+        17
+      ],
+      "benefits": [
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-0bac624ca6",
+      "title": "Jacobs CIFAR Research Fellowship Program 2027 (up to CHF 150,000)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Jacobs CIFAR Research Fellowship Program 2027. The Jacobs CIFAR Research Fellowship Program is a competitive fellowship for researchers who have completed their PhD within the past 10 years, whose work is dedicated to improving the learning and development of children and youth worldwide. The scope of",
+      "url": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027/",
+      "deadline": "2027-01-13",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1697d270e9",
+      "title": "ITU Secretary-General’s Youth Advisory Board – Second Cohort 2027",
+      "org": "Opportunities For Youth",
+      "description": "Opportunity: Youth Advisory Board Membership Organisation: International Telecommunication Union (ITU) Number of positions: 12 Age requirement: 18–28 years Duration: Two years Application deadline: 15 January 2027 Location: Global (with opportunities in Geneva, Switzerland) Join the next cohort of the ITU Secretary-General’s Youth Advisory Board! The ITU Secretary-General’s Youth Advisory Board (YAB) brings young…",
+      "url": "https://opportunitiesforyouth.org/2026/11/19/itu-secretary-generals-youth-advisory-board-second-cohort-2027/",
+      "deadline": "2027-01-15",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        5,
+        8,
+        9,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-e0bbb8566a",
+      "title": "National Treasury Internship Programme 2027: 24-Month Opportunities Available for Graduates Across Multiple Fields",
+      "org": "Youth Opportunities Hub",
+      "description": "Application Deadline: 15 January 2027 at 12:00 pm (midday) Graduates looking to gain valuable workplace experience in South Africa’s public sector have an opportunity to apply for the National Treasury Internship Programme for 2027 . The department is inviting applications for a 24-month internship programme that will provide successful candidates with an opportunity to develop professional skills and gain practical…",
+      "url": "https://youthopportunitieshub.com/national-treasury-internship-programme-2027-24-month-opportunities-available-for-graduates-across-multiple-fields/",
+      "deadline": "2027-01-15",
+      "location": "offline",
+      "country": "South Africa",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9,
+        10,
+        16,
+        17
+      ],
+      "benefits": [
+        "stipend",
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPL",
+        "ACPL",
+        "RSPL",
+        "RCPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-a088e64ab0",
+      "title": "Rick Hansen Foundation Youth Leadership Summit 2027 (Funded)",
+      "org": "Opportunity Desk",
+      "description": "The Rick Hansen Foundation Youth Leadership Summit 2027 is an exciting opportunity for young people aged 12–19 living in Canada, including young people with disabilities and allies passionate about accessibility and inclusion, to develop their leadership abilities, connect with other young changemakers, and contribute to building a more accessible and inclusive society. Organized by the Rick Hansen Foundation, the…",
+      "url": "https://opportunitydesk.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027/",
+      "deadline": "2027-01-15",
+      "location": "offline",
+      "country": "Canada",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        10
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-daf5b9d678",
+      "title": "SVRI Early Career Research Fellowships 2027 (Funded)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the SVRI Early Career Research Fellowships 2027. Too often, research on violence against women and violence against children in low- and middle-income countries is led and funded by institutions in high-income countries. This skews priorities and limits relevance. Locally led research, on the other hand, is more",
+      "url": "https://opportunitydesk.org/2026/12/03/svri-early-career-research-fellowships-2027-funded/",
+      "deadline": "2027-01-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        5
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-e69af5231f",
+      "title": "The UNAOC Generation Dialogue 2027 for young peacebuilders and youth-led organizations across Africa.",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: January 15, 2027 Applications are now open for the 2027 UNAOC Generation Dialogue. UNAOC invites applications from individual young peacebuilders (Pathway A) and youth-led organizations (Pathway B) in...",
+      "url": "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/",
+      "deadline": "2027-01-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-5983640802",
+      "title": "Bayer Foundation Scientific Fellowships 2027 (up to €10,000)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Bayer Foundation Scientific Fellowships 2027. The Bayer Foundation offers scientific fellowships for outstanding master, PhD, and medical students to pursue international research projects, internships, and more, providing additional funding for international placements to enhance their study programs. People studying in Germany must undertake placements in a",
+      "url": "https://opportunitydesk.org/2026/11/13/bayer-foundation-scientific-fellowships-2027/",
+      "deadline": "2027-01-18",
+      "location": "offline",
+      "country": "Germany",
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        3
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-41c055e3ca",
+      "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: January 25th, 2027 Applications are now open for the 2027 Bayer Foundation Women Empowerment Award. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for...",
+      "url": "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027/",
+      "deadline": "2027-01-25",
+      "location": "offline",
+      "country": "Germany",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        5,
+        8
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-58d00b20d7",
+      "title": "Bayer Foundation Women Entrepreneurs Award 2027 (€25,000 prize)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Bayer Foundation Women Entrepreneurs Award 2027. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for women entrepreneurs and their impact businesses that help drive social change and improve the lives of their communities in low- and middle- income countries in Asia Pacific,",
+      "url": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
+      "deadline": "2027-01-25",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        5,
+        8
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ACPG",
+        "ACPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1af09e8408",
+      "title": "Asia House Fellowship 2027/2028: Apply for a Fully Funded 12-Month Research Fellowship with a £24,000 Stipend",
+      "org": "Opportunities For Youth",
+      "description": "Applications are now open for the Asia House Fellowship 2027/2028 , an exciting opportunity for early-career professionals and researchers interested in international affairs, geopolitics, economics, trade, technology, and policy developments across Asia and the Middle East. Organised by Asia House, the fellowship aims to develop the next generation of business and policy leaders by providing talented individuals…",
+      "url": "https://opportunitiesforyouth.org/2026/11/20/asia-house-fellowship-2027-2028-apply-for-a-fully-funded-12-month-research-fellowship-with-a-24000-stipend/",
+      "deadline": "2027-01-31",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        7,
+        9,
+        13,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-4113f675ca",
+      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital minds, such as whether AI systems could have consciousness, welfare or moral status, and how society should respond.",
+      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+      "deadline": "2027-01-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-40f91a64cc",
+      "title": "OHCHR Minorities Fellowship Programme 2027: Fully Funded United Nations Fellowship Opportunity for Minority Human Rights Defenders Worldwide",
+      "org": "Opportunities For Youth",
+      "description": "The Office of the United Nations High Commissioner for Human Rights (OHCHR) is inviting applications from qualified individuals belonging to national, ethnic, religious, and linguistic minority communities worldwide for the 2027 OHCHR Minorities Fellowship Programme (MFP) . This international fellowship provides an important opportunity for minority human rights defenders, community activists, and representatives of…",
+      "url": "https://opportunitiesforyouth.org/2026/12/04/ohchr-minorities-fellowship-programme-2027-fully-funded-united-nations-fellowship-opportunity-for-minority-human-rights-defenders-worldwide/",
+      "deadline": "2027-01-31",
+      "location": "offline",
+      "country": "Switzerland",
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        10,
+        16,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "travel support",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1b3c974ba7",
+      "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders from national, ethnic, religious, and linguistic minority groups. By the end of the programme, fellows will gain a general understanding of the",
+      "url": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+      "deadline": "2027-01-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-83848f3ea8",
+      "title": "International Court of Justice Judicial Fellowship Programme 2027-2028",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the International Court of Justice Judicial Fellowship Programme 2027-2028. The Judicial Fellowship Programme, formerly known as the University Traineeship Programme, was established in 1999 to enable recent law graduates to gain professional experience by working for the International Court of Justice. The programme aims to deepen participants’",
+      "url": "https://opportunitydesk.org/2026/11/16/icj-judicial-fellowship-2027-2028/",
+      "deadline": "2027-02-05",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        16
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1594a7b343",
+      "title": "Beit Trust Postgraduate Scholarships 2027/2028 (Fully-funded)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Beit Trust Postgraduate Scholarships 2027/2028. In 2026, the Trust awarded 19 scholarships at British and South African universities, with the help of generous academic partnerships with leading institutions. Beit Trust Scholarships are for postgraduate study only. They do not fund undergraduate degrees, and their postgraduate focus",
+      "url": "https://opportunitydesk.org/2026/12/03/beit-trust-postgraduate-scholarships-2027-2028/",
+      "deadline": "2027-02-12",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "scholarship",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1eaa33f7aa",
+      "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Development 2027–2029",
+      "org": "Opportunities For Youth",
+      "description": "Are you passionate about education, international development, social justice and creating meaningful change through global education policies? The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED) is offering an exciting opportunity for international graduates to pursue an advanced postgraduate degree across four leading European universities, with 23 fully funded Erasmus Mundus…",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+      "deadline": "2027-02-12",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        10,
+        16
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "scholarship",
+        "certificate",
+        "travel support",
+        "mentorship",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "RSDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-cff3674f6f",
+      "title": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027. ADEA and the Comparative and International Education Society (CIES) invite African scholars and practitioners to apply for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize. This research grant supports locally grounded research that advances",
+      "url": "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027/",
+      "deadline": "2027-02-14",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        10
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-dddb72a0a5",
+      "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: February 14, 2027 (midnight Pacific Time) Applications are now open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize. ADEA and the Comparative and International Education...",
+      "url": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
+      "deadline": "2027-02-14",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        10
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-74b79818e2",
+      "title": "NASA Internship Programs 2027: Paid Internship Opportunities for University Students in Science, Technology, Engineering, and Other Fields",
+      "org": "Opportunities For Youth",
+      "description": "Are you a university student looking for an opportunity to gain practical work experience, develop professional skills, and contribute to some of the world’s most exciting scientific and technological projects? Would you like to work alongside leading scientists, engineers, researchers, and other professionals at the National Aeronautics and Space Administration (NASA)? The National Aeronautics and Space…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/nasa-internship-programs-2027-paid-internship-opportunities-for-university-students-in-science-technology-engineering-and-other-fields/",
+      "deadline": "2027-03-01",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        8,
+        9,
+        13
+      ],
+      "benefits": [
+        "stipend",
+        "certificate",
+        "travel support",
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-01af26991c",
+      "title": "Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the Malek Sghiri Scholarship 2027 to Study Arabic in Tunisia. The scholarship supports students, professionals and career changers who want to study Modern Standard Arabic in La Marsa, Tunisia, and pursue a short internship or research project in human rights, anti-corruption or civil society. Study Arabic in",
+      "url": "https://opportunitydesk.org/2026/11/19/malek-sghiri-scholarship-2027/",
+      "deadline": "2027-03-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        16
+      ],
+      "benefits": [
+        "scholarship"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-55d71c33d4",
+      "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
+      "org": "Opportunity Desk",
+      "description": "Applications for the UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 are now open. Globally, women make up only 33% of researchers (UNESCO Science Report 2021). The latest figures from the Institute for Statistics show that only 32% of researchers in Sub-Saharan Africa are women (UNESCO Call to",
+      "url": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
+      "deadline": "2027-03-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        5
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-a38e4d832c",
+      "title": "SADC Secondary School Essay Competition 2027 for students from SADC Member States (USD$ 3,250 Prize)",
+      "org": "Opportunities For Africans",
+      "description": "Application Deadline: 31st March 2027 Applications are now open for the 2027 SADC Secondary School Essay Competition. The SADC Secondary School Essay Competition is open to all Secondary School learners...",
+      "url": "https://www.opportunitiesforafricans.com/sadc-secondary-school-essay-competition-2027/",
+      "deadline": "2027-03-31",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Africans",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-ff92cc1d54",
+      "title": "SADC Secondary School Essay Competition 2027",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the SADC Secondary School Essay Competition 2027. The future prosperity of the Southern African Development Community (SADC) region lies in the hands of young people. Following a Decision of the SADC Council of Ministers in Windhoek, Republic of Namibia in 2000, SADC introduced the annual SADC Secondary",
+      "url": "https://opportunitydesk.org/2026/11/21/sadc-secondary-school-essay-competition-2027/",
+      "deadline": "2027-05-31",
+      "location": "offline",
+      "country": "Namibia",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-2d080ae48c",
+      "title": "Commonwealth Study Conferences Australia 2027: Global Leadership Conference in Australia and New Zealand",
+      "org": "Opportunities For Youth",
+      "description": "The Commonwealth Study Conferences Australia 2027 (CSC 2027) is an international leadership conference bringing together people from different countries, professional backgrounds and communities to explore leadership, collaboration and the future prosperity of Commonwealth nations. Operating under the theme “Global Leadership for a Prosperous and Sustainable Commonwealth,” the conference is scheduled to take place…",
+      "url": "https://opportunitiesforyouth.org/2026/11/24/commonwealth-study-conferences-australia-2027-global-leadership-conference-in-australia-and-new-zealand/",
+      "deadline": "2027-10-29",
+      "location": "offline",
+      "country": "Australia",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        9,
+        13,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "scholarship",
+        "travel support",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-41d9cacb04",
+      "title": "Apply Now: Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 | $90,000 in Funding for Young Innovators",
+      "org": "Opportunity Desk",
+      "description": "The MoveNow Social Innovation Challenge supports a global ecosystem of young impact founders, enabling youth-led solutions for and from underserved communities to take root and thrive.",
+      "url": "https://opportunitydesk.org/2026/10/16/allianz-x-social-shifters-movenow-social-innovation-challenge-2026-for-young-innovators/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9,
+        15
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ACPG",
+        "RCPG"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-b9fea54051",
+      "title": "Aspen Strategy Group Rising Leaders Program: A Year-Long Leadership Development Opportunity for Emerging Foreign Policy and National Security Leaders",
+      "org": "Opportunities For Youth",
+      "description": "The Aspen Strategy Group (ASG) Rising Leaders Program is an initiative designed to identify, develop, and connect the next generation of leaders in national security and foreign policy. Through an intensive year-long leadership development experience, the program brings together promising young professionals who are interested in contributing to discussions on major international security challenges, foreign policy…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/aspen-strategy-group-rising-leaders-program-a-year-long-leadership-development-opportunity-for-emerging-foreign-policy-and-national-security-leaders/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        13,
+        16,
+        17
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-64509a8fa4",
+      "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
+      "org": "Opportunities Corners",
+      "description": "The China Youth Summit 2027 is an international youth innovation and project competition that will take place in Shenzhen, China, from 28 June to 1 July 2027. Organized by Youth Break the Boundaries (YBB), the summit will bring together students, young leaders, and professionals from different countries to exchange ideas, develop innovative projects, and explore",
+      "url": "https://opportunitiescorners.com/china-youth-summit-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": "China",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities Corners",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-561fff8ff0",
+      "title": "Columbia Journalism School Opens 2027–2028 Graduate Admissions: Apply for Graduate Journalism Programmes at Columbia University in New York",
+      "org": "Opportunities For Youth",
+      "description": "Introduction Aspiring journalists, media professionals, and individuals looking to advance their careers in journalism and communications have an exciting opportunity to explore graduate-level education at one of the world’s leading academic institutions. Columbia Journalism School, part of Columbia University in New York, has officially opened its 2027–2028 graduate admissions application portal. The announcement…",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+      "deadline": null,
+      "location": "offline",
+      "country": "United States",
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        11,
+        13
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "RSPG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-669c9b19a6",
+      "title": "DAAD Heilbronn AI Fellowship 2027 (Funded)",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the DAAD Heilbronn AI Fellowship 2027. The Heilbronn AI Fellowship attracts outstanding international postdoctoral researchers to Heilbronn’s rapidly growing AI ecosystem. The programme supports cutting-edge AI research at institutions on the Bildungscampus Heilbronn and across the broader innovation network. Fellows benefit from a unique environment that combines academic excellence…",
+      "url": "https://opportunitydesk.org/2026/11/17/daad-heilbronn-ai-fellowship-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        9,
+        13,
+        15
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-0de6a7e8f5",
+      "title": "Digital Brand Architects HBCU Summer Talent Management Internship 2026",
+      "org": "Opportunity Desk",
+      "description": "Applications are open for the HBCU Summer Talent Management Internship 2026. Digital Brand Architects (DBA) is looking for a motivated, dedicated, and detail-oriented individual for an internship position within the Talent Management teams. The primary focus of this internship is to learn about the digital marketing business and provide support across multiple teams.",
+      "url": "https://opportunitydesk.org/2026/10/12/hbcu-summer-talent-management-internship-2026/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "f7ae5b0b-f226-4f4c-aedd-1e28be4c8048",
+      "title": "Digital Literacy for Senior Citizens",
+      "org": "Bridge Generations Korea",
+      "description": "Teach elderly community members in Seoul how to use smartphones and the internet safely.",
+      "url": "https://slearn.seoul.go.kr/",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": "Seoul",
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        10
+      ],
+      "benefits": [
+        "Volunteer hours (VMS 1365)",
+        "Certificate",
+        "Intergenerational connections"
+      ],
+      "sdgtiTypes": [
+        "ACPG",
+        "ACPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-e17422aaa4",
+      "title": "Erasmus+ UK 2026: Over £400 Million in Funding for International Study, Training, Youth and Sports Opportunities Across 30+ Countries",
+      "org": "Opportunities For Youth",
+      "description": "The Erasmus+ Programme is opening new opportunities for organisations and participants across the United Kingdom to gain international experience, develop professional skills, participate in educational exchanges, and establish partnerships in Europe and beyond. With more than £400 million in funding available for UK organisations , Erasmus+ offers substantial support for international learning, training…",
+      "url": "https://opportunitiesforyouth.org/2026/11/20/erasmus-uk-2026-over-400-million-in-funding-for-international-study-training-youth-and-sports-opportunities-across-30-countries/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        10,
+        13,
+        17
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-d290a4020b",
+      "title": "European Solidarity Corps: Volunteering, Local Projects and Humanitarian Aid (Fully-funded)",
+      "org": "Opportunities For Youth",
+      "description": "Are you aged 18 to 30 and looking for a meaningful way to support communities in Europe or beyond? The European Solidarity Corps (ESC) helps young people take part in projects that benefit communities, either abroad or in their own country. Through volunteering and local Solidarity Projects, you can make a positive difference, gain practical skills and experience new cultures. Humanitarian Aid Volunteering also…",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        5,
+        10,
+        13
+      ],
+      "benefits": [
+        "fully funded",
+        "stipend",
+        "certificate",
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "ACDL",
+        "ACDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-1f4f4dbf46",
+      "title": "Google Engineering & Technical Internships 2027",
+      "org": "Opportunity Desk",
+      "description": "Google has opened applications for their Engineering & Technical Internships 2027. The interns are integral to Google — involved and solving problems from the start. As a technical intern, you are excited about tackling the hard problems in technology. With internships across the globe, ranging from Software Engineering to User Experience, Google offers",
+      "url": "https://opportunitydesk.org/2026/10/03/google-engineering-technical-internships-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "bbf377d3-2b0d-43d0-8ea2-bab8745b1a0b",
+      "title": "Hangang River Cleanup Initiative",
+      "org": "Green Seoul Project",
+      "description": "Help keep the Han River clean and beautiful. Join monthly cleanup events along the riverbanks.",
+      "url": "https://english.seoul.go.kr/",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": "Seoul",
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        6,
+        11,
+        14
+      ],
+      "benefits": [
+        "Volunteer hours",
+        "Environmental training",
+        "Team building"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-794fc7d24d",
+      "title": "How to Attend the One Young World Summit 2027 in Tokyo: Scholarships, Funding and Applications",
+      "org": "Opportunities For Youth",
+      "description": "In 2027, One Young World returns to Asia for the first time since Bangkok 2015, with Tokyo set to host the Summit at the Tokyo International Forum. Taking place in a city where centuries-old tradition meets cutting-edge innovation, the Summit will celebrate the young leaders shaping our future through collaboration, creativity, and bold action. Building on one of One Young World’s most vibrant and visionary…",
+      "url": "https://opportunitiesforyouth.org/2026/11/14/how-to-attend-one-young-world-summit-2026-scholarships-lead2030-challenges-and-fully-funded-opportunities/",
+      "deadline": null,
+      "location": "offline",
+      "country": "Japan",
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        9,
+        10,
+        17
+      ],
+      "benefits": [
+        "scholarship",
+        "networking",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-574fad3b88",
+      "title": "How to Improve Your Appearance and Present Yourself With More Confidence",
+      "org": "Opportunity Desk",
+      "description": "Your appearance is not the most important thing about you, but it does influence how people first experience you. Before you speak, present your qualifications or demonstrate your skills, people often notice how you carry yourself, how well put together you look and whether your presentation fits the environment. This matters in interviews, conferences, networking",
+      "url": "https://opportunitydesk.org/2026/12/03/how-to-improve-your-appearance-and-present-yourself-with-more-confidence/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        13
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunity Desk",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "752c8ba6-bd55-4ed9-bd4b-fe6c1a335f0f",
+      "title": "International Humanitarian Response Training",
+      "org": "Red Cross Korea Youth",
+      "description": "Intensive online course on humanitarian principles, disaster response, and field operations.",
+      "url": "http://www.redcross.or.kr/eng/eng_help/help_volunteer.do",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        6,
+        16
+      ],
+      "benefits": [
+        "Professional certification",
+        "Career pathway",
+        "Network access"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1516826957135-700dedea698c?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-4e5eed7dbb",
+      "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+      "org": "Opportunities Corners",
+      "description": "Applications are now open for the KINDLING Global Summit 2027 in Malaysia. The summit will bring together 100 young leaders, emerging entrepreneurs, university students, community changemakers, and aspiring leaders from around the world for four days of leadership development, mentorship, networking, and collaborative projects. Organised by OPPNERGY, the KINDLING Global Summit 2027 will take place",
+      "url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": "Malaysia",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        8,
+        17
+      ],
+      "benefits": [
+        "fully funded",
+        "mentorship",
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "Opportunities Corners",
+      "addedAt": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-b1bba8c81a",
+      "title": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+      "org": "Opportunities Corners",
+      "description": "It’s time to study in Sweden and experience the Swedish way of life! Applications are now open for the KTH Scholarship 2027 in Sweden for international students who wish to pursue a Master’s degree. The KTH Royal Institute of Technology is a prestigious public research university located in Stockholm, Sweden. The KTH Scholarship is a competitive",
+      "url": "https://opportunitiescorners.com/kth-scholarship-in-sweden-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": "Sweden",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [
+        "scholarship"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities Corners",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-9c8f58444e",
+      "title": "Leadership and Peace Summit Morocco 2027 (Fully Funded)",
+      "org": "Opportunities Corners",
+      "description": "Applications are open for the Leadership & Peace Summit Morocco 2027, an international summit bringing together emerging leaders, young professionals, students, changemakers, and peace advocates from around the world. Organized by the Voice for Rights International (VFRI), the summit will focus on leadership, peacebuilding, diplomacy, cross-cultural understanding, and global cooperation. The Leadership & Peace Summit",
+      "url": "https://opportunitiescorners.com/leadership-and-peace-summit-morocco/",
+      "deadline": null,
+      "location": "offline",
+      "country": "Morocco",
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [
+        "fully funded"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL"
+      ],
+      "source": "Opportunities Corners",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-7143ff6c11",
+      "title": "OIST Internship in Japan (Fully Funded) (Fall 2027)",
+      "org": "Opportunities Corners",
+      "description": "Applications are now open for the OIST Internship in Japan for the Fall 2027 intake. The Okinawa Institute of Science and Technology (OIST) offers a fully funded internship for international students from all over the world. The internship duration ranges from 3 to 6 months and will take place from October 1, 2027, to March",
+      "url": "https://opportunitiescorners.com/oist-internship-in-japan-fall-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": "Japan",
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        9
+      ],
+      "benefits": [
+        "fully funded"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "Opportunities Corners",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-0cdb57e8b6",
+      "title": "Sea Harvest Graduate Talent Pool 2027",
+      "org": "Youth Opportunities Hub",
+      "description": "Application Deadline: Not Specified Sea Harvest is building a Graduate Talent Pool to identify and develop bright, driven young professionals for opportunities across its business. Eligibility Recent graduates or final-year students (graduating within the next 6 months) A relevant tertiary qualification – Diploma, Bachelor’s, Honours, or equivalent Fields like Supply Chain & Logistics, Finance & Accounting, Human…",
+      "url": "https://youthopportunitieshub.com/sea-harvest-graduate-talent-pool-2027/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        2,
+        4,
+        9,
+        14
+      ],
+      "benefits": [
+        "mentorship"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "30560ecd-89ae-45c7-bac7-3873f39aee9d",
+      "title": "Seoul Community Food Bank Program",
+      "org": "Seoul Food Alliance",
+      "description": "Help distribute food to families in need across Seoul. Flexible hours, immediate impact in your local community.",
+      "url": "https://www.foodbank1377.org/",
+      "deadline": null,
+      "location": "offline",
+      "country": "South Korea",
+      "city": "Seoul",
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        2
+      ],
+      "benefits": [
+        "Volunteer hours (VMS 1365)",
+        "Community service certificate"
+      ],
+      "sdgtiTypes": [
+        "ACPL",
+        "RCPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "open",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "op-1bfc3b1b52",
+      "title": "WHO Launches Together for Science and Health: A Global Movement Inviting Organizations to Strengthen Trust in Science and Improve Health for All",
+      "org": "Opportunities For Youth",
+      "description": "The World Health Organization (WHO) has invited organizations and institutions worldwide to join its new global movement, Together for Science and Health, an initiative designed to strengthen the relationship between science, health and society. Through collaboration, evidence-informed decision-making and effective science communication, the movement aims to build public trust in scientific evidence, promote…",
+      "url": "https://opportunitiesforyouth.org/2026/11/14/who-launches-together-for-science-and-health-a-global-movement-inviting-organizations-to-strengthen-trust-in-science-and-improve-health-for-all/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        2,
+        3,
+        10,
+        17
+      ],
+      "benefits": [
+        "networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "RSPG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-6ab0de4989",
+      "title": "Youth Ecopreneur Programme (YECO) 2026/27: Eligibility, Benefits, Green Business Support and How to Apply",
+      "org": "Opportunities For Youth",
+      "description": "The Youth Ecopreneur Programme (YECO) is an international initiative supporting young entrepreneurs who are developing business solutions to environmental challenges. Implemented by the International Trade Centre’s (ITC) Ye! Community and the G20 Global Land Initiative/United Nations Convention to Combat Desertification (UNCCD), the programme aims to help young innovators scale green businesses, restore land…",
+      "url": "https://opportunitiesforyouth.org/2026/10/14/youth-ecopreneur-programme-yeco-2026-27-eligibility-benefits-green-business-support-and-how-to-apply/",
+      "deadline": null,
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        8,
+        9,
+        13,
+        15
+      ],
+      "benefits": [
+        "stipend",
+        "travel support",
+        "mentorship",
+        "networking",
+        "prize"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "Opportunities For Youth",
+      "addedAt": "2026-11-22",
+      "lastSeen": "2026-11-22",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "op-81b155ecc8",
+      "title": "Zizwe Mining Mechanical Apprenticeships 2026: Start Your Trade in Middelburg With Grade 12 Technical or N2",
+      "org": "Youth Opportunities Hub",
+      "description": "Zizwe Mining Mechanical Apprenticeships 2026: Start Your Trade in Middelburg With Grade 12 Technical or N2 Young South Africans who want a hands-on career in the mechanical trade have a new opening to consider. Zizwe Mining has advertised Mechanical Apprenticeships at its Middelburg operation. The role is full time, and successful candidates will be developed to acquire a trade in the mechanical field while working…",
+      "url": "https://youthopportunitieshub.com/zizwe-mining-mechanical-apprenticeships-2026-start-your-trade-in-middelburg-with-grade-12-technical-or-n2/",
+      "deadline": null,
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        9,
+        13
+      ],
+      "benefits": [
+        "certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "Youth Opportunities Hub",
+      "addedAt": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "open",
+      "curated": false,
+      "image": null
+    },
+    {
+      "id": "906fd04d-3ab8-4dde-baa7-db98d1b4cf68",
+      "title": "Youth Policy Advisory Board 2026",
+      "org": "Seoul Youth Council",
+      "description": "Advise Seoul Metropolitan Government on youth-related policies. Monthly meetings with city officials.",
+      "url": "https://youth.seoul.go.kr/",
+      "deadline": "2026-01-31",
+      "location": "offline",
+      "country": "South Korea",
+      "city": "Seoul",
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        11,
+        16
+      ],
+      "benefits": [
+        "Leadership experience",
+        "Government connections",
+        "Certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPL",
+        "RSPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "92365788-605a-48a8-a610-a09ee4304a2d",
+      "title": "Harvard Model United Nations 2026",
+      "org": "Harvard University",
+      "description": "The world's largest Model UN conference, bringing together 3,000+ delegates from around the globe. Experience high-level diplomatic simulation.",
+      "url": "https://www.hnmun.org",
+      "deadline": "2026-02-20",
+      "location": "offline",
+      "country": "United States",
+      "city": "Boston",
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [
+        "Certificate",
+        "Awards",
+        "Networking",
+        "Career Opportunities"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "RSPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "9b840261-a0da-458d-83ca-de10582b08a1",
+      "title": "Microsoft Imagine Cup 2026",
+      "org": "Microsoft",
+      "description": "The world's premier student technology competition. Build solutions for global challenges.",
+      "url": "https://imaginecup.microsoft.com",
+      "deadline": "2026-02-28",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        9,
+        17
+      ],
+      "benefits": [
+        "Prize Money ($100,000)",
+        "Azure Credits",
+        "Mentorship"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "65fbffdf-88d5-45b6-94fe-26da3dab586a",
+      "title": "Model United Nations Seoul 2026",
+      "org": "MUN Seoul",
+      "description": "Represent a country and debate global issues in this immersive diplomatic simulation experience.",
+      "url": "https://munkorea.com/",
+      "deadline": "2026-02-28",
+      "location": "offline",
+      "country": "South Korea",
+      "city": "Seoul",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [
+        "Certificate",
+        "Best Delegate awards",
+        "Networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "RSPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "760439d7-6595-473b-9410-0e72895b8a5b",
+      "title": "Youth Advisory Board Member for Global Health Initiatives",
+      "org": "WHO (World Health Organization)",
+      "description": "Serve on a youth advisory board providing input on global health programs. Your insights will help shape initiatives focused on improving child and adolescent health worldwide.",
+      "url": "https://www.who.int/about/what-we-do/youth-engagement",
+      "deadline": "2026-02-28",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        3,
+        4,
+        17
+      ],
+      "benefits": [
+        "certificate",
+        "policy influence",
+        "networking with global health experts"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": null
+    },
+    {
+      "id": "a88a4a58-2777-4172-9d2c-1837df2eccf8",
+      "title": "TEDxYouth Speaker Program",
+      "org": "TED",
+      "description": "Share your ideas worth spreading. Apply to speak at TEDxYouth events worldwide.",
+      "url": "https://www.ted.com/participate/organize-a-local-tedx-event",
+      "deadline": "2026-03-01",
+      "location": "offline",
+      "country": "United Kingdom",
+      "city": "London",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        10,
+        17
+      ],
+      "benefits": [
+        "Platform",
+        "Video Publication",
+        "Networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "337fe92e-e069-46e3-802a-583ec0fe36bf",
+      "title": "Global Youth Climate Summit 2026",
+      "org": "Youth Climate Network",
+      "description": "Join youth delegates from 50+ countries to discuss climate action strategies and create policy proposals for COP31.",
+      "url": "https://www.greeneriscleaner.org/",
+      "deadline": "2026-03-15",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        13,
+        17
+      ],
+      "benefits": [
+        "Certificate",
+        "Networking",
+        "Publication opportunity"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "RSDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "aab9545c-cd45-4f9d-a02c-59abcbe28508",
+      "title": "Online Youth Volunteer for Peace Ambassadors",
+      "org": "Service Civil International (SCI)",
+      "description": "The Youth for Peace Ambassadors program aims to empower young individuals to become active agents of peacebuilding in their communities. Volunteers will participate in online training, develop peace initiatives, and engage in cross-cultural dialogue.",
+      "url": "https://www.sci.ngo/volunteer",
+      "deadline": "2026-03-15",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        16,
+        17
+      ],
+      "benefits": [
+        "certificate",
+        "leadership training",
+        "networking opportunities"
+      ],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": null
+    },
+    {
+      "id": "90526624-273a-43f5-9771-9282fec99bac",
+      "title": "UN Youth Climate Action Summit 2026",
+      "org": "United Nations",
+      "description": "Join young climate activists from 150+ countries to develop policy recommendations for COP31. Includes workshops, networking, and direct engagement with UN officials.",
+      "url": "https://www.un.org/youth",
+      "deadline": "2026-03-15",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        13,
+        17
+      ],
+      "benefits": [
+        "Certificate",
+        "UN Recognition",
+        "Networking"
+      ],
+      "sdgtiTypes": [
+        "ASDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1611270629569-8b357cb88da9?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "976d2e1b-2388-4f43-8eaf-a04f72df7de2",
+      "title": "Wildlife Conservation Society Internship",
+      "org": "Wildlife Conservation Society",
+      "description": "Work alongside wildlife biologists in conservation projects across protected areas.",
+      "url": "https://www.wcs.org/internships",
+      "deadline": "2026-03-31",
+      "location": "offline",
+      "country": "Kenya",
+      "city": "Nairobi",
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        14,
+        15
+      ],
+      "benefits": [
+        "Stipend",
+        "Field Experience",
+        "Certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL",
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1474511320723-9a56873571b7?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "87b43428-f843-415d-9866-30f55ece9f1f",
+      "title": "Google Summer of Code 2026",
+      "org": "Google",
+      "description": "Spend summer writing code for open source projects. Get paid stipend while learning from experienced mentors.",
+      "url": "https://summerofcode.withgoogle.com",
+      "deadline": "2026-04-01",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        9,
+        17
+      ],
+      "benefits": [
+        "Stipend ($1500-$6600)",
+        "Mentorship",
+        "Career Path"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "11f8cf90-954f-40d3-b21f-722d82b87a68",
+      "title": "SDG Data Visualization Challenge 2026",
+      "org": "UN Youth Association Korea",
+      "description": "Create compelling infographics or interactive dashboards to communicate SDG progress data to the public.",
+      "url": "https://www.sdsnyouth.org/networks/korea",
+      "deadline": "2026-04-01",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        4,
+        17
+      ],
+      "benefits": [
+        "Prize money (₩500,000)",
+        "Feature on UN website",
+        "Certificate"
+      ],
+      "sdgtiTypes": [
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "b6adff57-6427-46ad-89e6-5ea4bbcb94c0",
+      "title": "International Biology Olympiad 2026",
+      "org": "IBO",
+      "description": "Compete with the brightest biology students worldwide. Represent your country at this prestigious competition.",
+      "url": "https://www.ibo-info.org",
+      "deadline": "2026-04-15",
+      "location": "offline",
+      "country": "Germany",
+      "city": "Berlin",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        14,
+        15
+      ],
+      "benefits": [
+        "Medals",
+        "Scholarship Opportunities",
+        "Global Recognition"
+      ],
+      "sdgtiTypes": [
+        "RSPG",
+        "RSPL",
+        "RCPG",
+        "RCPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "b62b5c53-c0aa-4d1f-96d8-e1726e341f4f",
+      "title": "Red Cross Humanitarian Leadership Program",
+      "org": "International Red Cross",
+      "description": "Intensive training in humanitarian response, disaster management, and community resilience building.",
+      "url": "https://www.ifrc.org/youth",
+      "deadline": "2026-04-30",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        3,
+        11,
+        16
+      ],
+      "benefits": [
+        "Certification",
+        "Career Pathway",
+        "Network Access"
+      ],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "4c69eb29-6eeb-4a20-a152-7d08fc68a314",
+      "title": "Virtual Changemakers for Climate Action",
+      "org": "UNICEF",
+      "description": "Join a global network of young climate advocates. This virtual program will equip you with the knowledge and skills to lead climate action projects in your local area and contribute to international climate policy discussions.",
+      "url": "https://www.unicef.org/opportunities/youth-climate-action",
+      "deadline": "2026-04-30",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "team",
+      "sdgs": [
+        13,
+        11,
+        17
+      ],
+      "benefits": [
+        "certificate",
+        "mentorship",
+        "opportunity to present at conferences"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": null
+    },
+    {
+      "id": "a1e82773-c9c4-4e89-9c59-6a298f4c6320",
+      "title": "World Science Festival Student Program",
+      "org": "World Science Festival",
+      "description": "Engage with leading scientists and participate in hands-on experiments and discussions.",
+      "url": "https://www.worldsciencefestival.com",
+      "deadline": "2026-05-20",
+      "location": "offline",
+      "country": "United States",
+      "city": "New York",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        9
+      ],
+      "benefits": [
+        "Access Pass",
+        "Networking",
+        "Certificate"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG",
+        "RSPG",
+        "RCPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "0ae9bfa2-cbde-4d51-85fa-49cf448814fc",
+      "title": "World Food Programme Innovation Challenge",
+      "org": "World Food Programme",
+      "description": "Submit innovative solutions to end global hunger. Top ideas get funding and implementation support.",
+      "url": "https://innovation.wfp.org",
+      "deadline": "2026-05-30",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        2,
+        9
+      ],
+      "benefits": [
+        "Prize Money ($25,000)",
+        "Mentorship",
+        "Pilot Funding"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "b83f5138-ded7-45ea-8d8c-986fbaef8da5",
+      "title": "Online Content Creator for Sustainable Development Goals (SDGs)",
+      "org": "United Nations Volunteers (UNV)",
+      "description": "Are you passionate about the SDGs and skilled in content creation? We're looking for young volunteers to produce engaging online content (videos, articles, social media posts) to raise awareness and inspire action on the SDGs.",
+      "url": "https://www.unv.org/types-of-volunteering/online-volunteering",
+      "deadline": "2026-05-31",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        17
+      ],
+      "benefits": [
+        "certificate",
+        "portfolio development",
+        "global recognition"
+      ],
+      "sdgtiTypes": [
+        "ACDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": null
+    },
+    {
+      "id": "660b5078-e407-4cd1-9299-0d050b02ceaa",
+      "title": "Habitat for Humanity Build Week",
+      "org": "Habitat for Humanity",
+      "description": "Help build affordable housing for families in need. No construction experience required.",
+      "url": "https://www.habitat.org/volunteer",
+      "deadline": "2026-06-15",
+      "location": "offline",
+      "country": "United States",
+      "city": "Atlanta",
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        1,
+        11
+      ],
+      "benefits": [
+        "Volunteer Hours",
+        "Certificate",
+        "Skills Training"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "ACPG",
+        "ACPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "c63d24e1-d67c-4e78-910a-773074514d37",
+      "title": "Ashoka Young Changemakers",
+      "org": "Ashoka",
+      "description": "Be recognized as a young social entrepreneur. Access resources, mentorship, and funding.",
+      "url": "https://www.ashoka.org/young-changemakers",
+      "deadline": "2026-06-30",
+      "location": "online",
+      "country": null,
+      "city": null,
+      "duration": "long",
+      "teamSize": "individual",
+      "sdgs": [
+        1,
+        8,
+        10
+      ],
+      "benefits": [
+        "Fellowship",
+        "Funding Access",
+        "Network"
+      ],
+      "sdgtiTypes": [
+        "ASDG",
+        "ACDG",
+        "RSDG",
+        "RCDG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "3c452f6c-d0b7-401b-8335-736a923388a5",
+      "title": "European Youth Parliament Sessions",
+      "org": "European Youth Parliament",
+      "description": "Debate EU policies and develop resolutions. Network with young Europeans passionate about politics.",
+      "url": "https://eyp.org",
+      "deadline": "2026-07-15",
+      "location": "offline",
+      "country": "Belgium",
+      "city": "Brussels",
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        16,
+        17
+      ],
+      "benefits": [
+        "Certificate",
+        "Travel Support",
+        "Networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "3fd3c474-4e4f-4faf-8477-0c8b2aa4b00e",
+      "title": "One Young World Summit 2026",
+      "org": "One Young World",
+      "description": "Join 2,000+ young leaders for the most impactful youth leadership summit. Connect with world leaders.",
+      "url": "https://www.oneyoungworld.com",
+      "deadline": "2026-09-10",
+      "location": "offline",
+      "country": "Japan",
+      "city": "Tokyo",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        17
+      ],
+      "benefits": [
+        "Scholarship Available",
+        "Network",
+        "Mentorship"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "RSPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "c725abb0-6792-4dc7-8a3a-3cfa6092566c",
+      "title": "Ocean Cleanup Beach Challenge",
+      "org": "The Ocean Cleanup",
+      "description": "Organize or join beach cleanup events worldwide. Track your impact through the global leaderboard.",
+      "url": "https://theoceancleanup.com/beach-cleanup",
+      "deadline": "2026-09-15",
+      "location": "offline",
+      "country": null,
+      "city": null,
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        6,
+        14
+      ],
+      "benefits": [
+        "Certificate",
+        "Impact Tracking",
+        "Community"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1484291470158-b8f8d608850d?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "be58263b-6b30-4f59-b44c-4576e8f30c0d",
+      "title": "Global Citizen Festival Volunteer",
+      "org": "Global Citizen",
+      "description": "Support one of the world's largest advocacy events. Help end extreme poverty through action.",
+      "url": "https://www.globalcitizen.org/festival",
+      "deadline": "2026-09-20",
+      "location": "offline",
+      "country": "United States",
+      "city": "New York",
+      "duration": "short",
+      "teamSize": "team",
+      "sdgs": [
+        1,
+        2,
+        10
+      ],
+      "benefits": [
+        "Free Festival Access",
+        "Volunteer Hours",
+        "Networking"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ACPG"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&h=400&fit=crop"
+    },
+    {
+      "id": "ef18969c-9c5c-4dfc-814d-c68fc17db90e",
+      "title": "UNESCO Youth Forum 2026",
+      "org": "UNESCO",
+      "description": "Contribute to UNESCO's youth strategy and connect with decision-makers in education and culture.",
+      "url": "https://www.unesco.org/en/youth",
+      "deadline": "2026-10-15",
+      "location": "offline",
+      "country": "France",
+      "city": "Paris",
+      "duration": "short",
+      "teamSize": "individual",
+      "sdgs": [
+        4,
+        11,
+        16
+      ],
+      "benefits": [
+        "Travel Support",
+        "Certificate",
+        "Policy Impact"
+      ],
+      "sdgtiTypes": [
+        "ASPG",
+        "ASPL",
+        "RSPG",
+        "RSPL"
+      ],
+      "source": "SDG Spark curated",
+      "addedAt": "2026-01-01",
+      "lastSeen": "2026-01-01",
+      "status": "expired",
+      "curated": true,
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c476?w=600&h=400&fit=crop"
+    }
+  ]
+}
